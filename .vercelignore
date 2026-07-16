@@ -1,0 +1,7 @@
+.pytest_cache/
+tests/
+work/
+outputs/
+*.pyc
+__pycache__/
+.env

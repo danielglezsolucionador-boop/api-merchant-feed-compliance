@@ -1,0 +1,43 @@
+{
+  "artifact_id": "iso4217-currencies-2026-04",
+  "source_version": "ISO 4217:2015 snapshot 2026-04",
+  "alphabetic_codes": [
+    "AED",
+    "ARS",
+    "AUD",
+    "BRL",
+    "CAD",
+    "CHF",
+    "CLP",
+    "CNY",
+    "COP",
+    "CZK",
+    "DKK",
+    "EUR",
+    "GBP",
+    "HKD",
+    "HUF",
+    "IDR",
+    "ILS",
+    "INR",
+    "JPY",
+    "KRW",
+    "MXN",
+    "NOK",
+    "NZD",
+    "PEN",
+    "PLN",
+    "RON",
+    "SEK",
+    "SGD",
+    "THB",
+    "TRY",
+    "USD",
+    "UYU",
+    "ZAR"
+  ],
+  "notes": [
+    "Minimal V1 runtime set for Merchant Feed Compliance examples and shipping snapshot countries.",
+    "Update requires explicit maintenance, not runtime download."
+  ]
+}

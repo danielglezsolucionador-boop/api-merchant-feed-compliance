@@ -1,0 +1,49 @@
+{
+  "artifact_id": "merchant-attribute-catalog-2026-04",
+  "source_version": "2026-04",
+  "known_attributes": [
+    "id",
+    "title",
+    "description",
+    "link",
+    "image_link",
+    "availability",
+    "price",
+    "sale_price",
+    "sale_price_effective_date",
+    "condition",
+    "brand",
+    "gtin",
+    "mpn",
+    "identifier_exists",
+    "item_group_id",
+    "item_group_title",
+    "color",
+    "size",
+    "pattern",
+    "material",
+    "age_group",
+    "gender",
+    "shipping",
+    "isbn"
+  ],
+  "availability_values": [
+    "in_stock",
+    "out_of_stock",
+    "preorder",
+    "backorder"
+  ],
+  "condition_values": [
+    "new",
+    "used",
+    "refurbished"
+  ],
+  "variant_differentiators": [
+    "color",
+    "size",
+    "pattern",
+    "material",
+    "age_group",
+    "gender"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "artifact_id": "merchant-identifier-profiles-2026-04",
+  "source_version": "2026-04",
+  "profiles": [
+    "general_with_gtin",
+    "general_without_gtin",
+    "custom_or_no_upi",
+    "book_or_media_without_gtin",
+    "apparel_without_brand",
+    "unknown"
+  ],
+  "identifier_exists_values": [
+    "yes",
+    "no"
+  ],
+  "notes": [
+    "V1 requires an explicit profile and never infers category from title.",
+    "unknown produces conditional_unverifiable for UPI requirements."
+  ]
+}

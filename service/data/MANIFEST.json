@@ -1,0 +1,46 @@
+[
+  {
+    "artifact_id": "merchant-identifier-profiles-2026-04",
+    "local_path": "service/data/identifier_profiles.json",
+    "source_url": "https://support.google.com/merchants/answer/7052112?hl=en",
+    "source_version": "2026-04",
+    "source_tag_or_commit": "merchant-center-help-snapshot-2026-04",
+    "source_date": "2026-04",
+    "retrieved_at": "2026-07-14",
+    "license": "Google Terms of Service; minimal local validation facts.",
+    "sha256": "3b45e8aa5b17ff2cdfd21c46dbc2eeecea7bb355665d2c96d3ad14c8642b0283"
+  },
+  {
+    "artifact_id": "merchant-shipping-countries-2026-04",
+    "local_path": "service/data/shipping_countries_2026_04.json",
+    "source_url": "https://support.google.com/merchants/answer/6324484?hl=en",
+    "source_version": "2026-04",
+    "source_tag_or_commit": "merchant-center-help-snapshot-2026-04",
+    "source_date": "2026-04",
+    "retrieved_at": "2026-07-14",
+    "license": "Google Terms of Service; minimal local validation facts.",
+    "sha256": "443ce6191c5bfd8d1069d82ac11914edfd93e5b6d8d7e2151534f626583acb03"
+  },
+  {
+    "artifact_id": "iso4217-currencies-2026-04",
+    "local_path": "service/data/iso4217.json",
+    "source_url": "https://www.iso.org/iso-4217-currency-codes.html",
+    "source_version": "ISO 4217:2015 snapshot 2026-04",
+    "source_tag_or_commit": "iso4217-2015-local-subset-2026-04",
+    "source_date": "2026-04",
+    "retrieved_at": "2026-07-14",
+    "license": "ISO allows free-of-charge use of ISO 4217 codes; local subset.",
+    "sha256": "67c1025793af96132909d24a133325209563c08f57b98db416c9140dfe3026d5"
+  },
+  {
+    "artifact_id": "merchant-attribute-catalog-2026-04",
+    "local_path": "service/data/attribute_catalog_2026_04.json",
+    "source_url": "https://support.google.com/merchants/answer/7052112?hl=en",
+    "source_version": "2026-04",
+    "source_tag_or_commit": "merchant-center-help-snapshot-2026-04",
+    "source_date": "2026-04",
+    "retrieved_at": "2026-07-14",
+    "license": "Google Terms of Service; minimal local validation facts.",
+    "sha256": "113442beb805e47e98c8c1b0ee5b0d466d7feaa613ddaa3d4cff26542ba84e4e"
+  }
+]
